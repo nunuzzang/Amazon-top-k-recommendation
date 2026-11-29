@@ -90,10 +90,3 @@ python ens.py final.csv cache/ui_full.npy:sub_c0i_z_scores.npy cache/ui_full.npy
 | LightGBM | binary, 31 leaves, lr 0.05, min_data_in_leaf 500, feature/bagging fraction 0.8, λ_L2 10, 600 rounds |
 | 구매 순서 인접 | 거리 1~3, 가중치 1/d, 양방향, deg^-0.5 정규화 |
 | item2vec | skip-gram, 64차원, window 3과 8, negative 10, 25 epoch |
-
-## 규정 관련
-
-- 대회 제공 데이터 외의 외부 데이터셋은 사용하지 않았습니다.
-- CLIP은 제공된 메타데이터(상품명, 이미지 URL)에서 특징을 추출하는 데만 사용했습니다.
-- Ordering Artifact(리뷰 파일 저장 순서)는 공지에 따라 이번 대회에 한해 허용된 방법으로 사용했습니다(Seed 보완, 이웃 수 특징, 이웃 유저 EASE).
-- 코드 작성에 생성형 AI(Claude)를 사용했습니다. 자세한 내용은 보고서에 적었습니다.
