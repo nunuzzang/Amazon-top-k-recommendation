@@ -1,0 +1,11 @@
+data/
+cache*/
+gpuout*/
+emb/
+*.npy
+*.npz
+*.pt
+*.csv
+*.txt
+!requirements.txt
+__pycache__/
