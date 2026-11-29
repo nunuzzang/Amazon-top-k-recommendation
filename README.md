@@ -1,8 +1,7 @@
 # Amazon Top-K Recommendation (Data Science, Fall 2026, SSU)
 
-Kaggle "Amazon Top-K Recommendation" 대회(Recall@20) 제출 코드입니다. 최종 Public 리더보드 점수는 0.08221입니다.
+Kaggle "Amazon Top-K Recommendation" 대회(Recall@20) 제출 코드. 최종 Public 리더보드 점수는 0.08221입니다.
 
-> 대회 데이터와 데이터에서 만든 파일(임베딩, 특징, 점수, 제출 파일)은 재배포 금지 규정에 따라 포함하지 않았습니다.
 > Kaggle 대회 페이지에서 `train.csv`, `test.csv`, `item_meta.jsonl`, `train_reviews.jsonl`을 받아 `data/` 폴더에 넣어 주세요.
 
 ## 파이프라인
